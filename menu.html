@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Complet - Chez Carlos</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    /* NOUVEAU FOND SIMPLE ET PRO */
+    body {
+      background-color: #FFF7ED;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      color: #2B1A0E;
+      padding: 0 10px;
+      margin-top: 20px;
+    }
+
+    p {
+      color: #5A4A3A;
+      font-size: 18px;
+    }
+
+    .nav {
+      background-color: #1A1A1A;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .menu {
+       display: flex;
+       flex-wrap: wrap;
+       gap: 20px;
+       justify-content: center;
+       padding: 10px;
+     }
+     img {
+       width: 100%;
+       height: 250px;
+       object-fit: cover;
+       border-radius: 15px 15px 0 0;
+     }
+
+    .carte {
+       background-color: white;
+       padding: 0 0 15px 0;
+       margin: 0;
+       border-radius: 15px;
+       width: 300px;
+       box-sizing: border-box;
+       box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+       overflow: hidden;
+     }
+    .carte h2 {
+      color: #2B1A0E;
+      padding: 0 10px;
+    }
+    .carte p {
+      color: #5A4A3A;
+      padding: 0 10px;
+    }
+   
+    .prix {
+      color: #E65100;
+      font-weight: bold;
+      font-size: 20px;
+    }
+ button {
+       background-color: #25D366;
+       color: white;
+       padding: 15px 25px;
+       border: none;
+       border-radius: 10px;
+       font-size: 18px;
+       cursor: pointer;
+     }
+
+    .footer {
+      background-color: #1A1A1A;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    .footer p {
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      .nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+      .nav a {
+        font-size: 18px;
+      }
+      .menu {
+        flex-direction: column;
+        align-items: center;
+      }
+      .carte {
+        width: 90%;
+      }
+      h1 {
+        font-size: 26px;
+      }
+      button {
+        width: 90%;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="nav">
+    <a href='/'>🏠 Accueil</a>
+    <a href='/menu'>🍛 Menu Complet</a>
+    <a href='/contact'>📞 Contact</a>
+  </div>
+
+  <h1>🍛 Menu Complet - Chez Carlos</h1>
+  <p>Ici, tu vois TOUS nos plats !</p>
+
+  <div class="menu">
+    <div class="carte">
+      <img src="783c7dd509e80e6c16ee839d96c98637.jpg" alt="">
+      <h2>Pâte avec sauce</h2>
+      <p>Pâte délicieuse avec sauce tomate</p>
+      <p class="prix">1000 FCFA</p>
+    </div>
+
+    <div class="carte">
+      <img src="OIP (3).webp" alt="">  
+       <h2>Haricot avec gari</h2>
+      <p>Haricot bien préparé</p>
+      <p class="prix">1000 FCFA</p>
+    </div>
+
+    <div class="carte">
+      <img src="be674b0192ea2545384c213e7ca60055.jpg" alt="">
+      <h2>Poisson braisé</h2>
+      <p>Poisson frais braisé au feu</p>
+      <p class="prix">2500 FCFA</p>
+    </div>
+
+    <div class="carte">
+      <img src="OIP (4).webp" alt="">
+      <h2>Riz au gras</h2>
+      <p>Riz délicieux avec sauce tomate et viande</p>
+      <p class="prix">1500 FCFA</p>
+    </div>
+
+    <div class="carte">
+      <img src="attieke-recette-1024x576.jpg" alt="">
+      <h2>Attiéké avec poisson</h2>
+      <p>Attiéké très délicieux</p>
+      <p class="prix">1500 FCFA</p>
+    </div>
+
+    <div class="carte">
+      <img src="recipe-7655-step-8-1771945286023.avif" alt="">
+      <h2>Spaghetti</h2>
+      <p>Un goût pas comme les autres</p>
+      <p class="prix">1500 FCFA</p>
+    </div>
+  </div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 15px; margin: 20px 0;">
+  <a href='/'><button>⬅️ Retour à l'accueil</button></a>
+  <a href="https://wa.me/2290162673174?text=Bonjour Chez Carlos, je veux commander !"><button>Commander sur WhatsApp</button></a>
+</div>
+
+  <div class="footer">
+    <h3>Chez Carlos</h3>
+    <p>📍 Calavi, Bénin</p>
+    <p>🕐 Ouvert tous les jours : 10h - 22h</p>
+    <p>📞 0162673174</p>
+  </div>
+
+</body>
+</html>
